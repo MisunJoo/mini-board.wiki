@@ -1,23 +1,23 @@
 ```
-CREATE USER (
-	id int not null, auto_increment,
-	user_id varchar(20),
+CREATE TABLE user (
+	id bigint not null auto_increment,
+	user_name varchar(20),
 	password varchar(20),
 	primary key(id)
 );
 ```
 
 ```
-CREATE ARTICLE (
-	id int not null, auto_increment,
+CREATE TABLE article (
+	id bigint not null auto_increment,
 	user_id varchar(20),
 	country varchar(10),
 	category varchar(10),
 	title varchar(50),
 	content varchar(500),
-	date Date,
+	reg_date Date,
 	primary key(id),
-	foreign key user_id references USER(user_id)
+	foreign key(user_id) references user(user_id)
 );
 ```
 
