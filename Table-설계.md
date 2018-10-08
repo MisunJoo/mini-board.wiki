@@ -1,6 +1,6 @@
 ```
 CREATE USER (
-	id not null, auto_increment,
+	id int not null, auto_increment,
 	user_id varchar(20),
 	password varchar(20),
 	primary key(id)
@@ -9,7 +9,7 @@ CREATE USER (
 
 ```
 CREATE ARTICLE (
-	id not null, auto_increment,
+	id int not null, auto_increment,
 	user_id varchar(20),
 	country varchar(10),
 	category varchar(10),
