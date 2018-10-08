@@ -17,6 +17,6 @@ CREATE ARTICLE (
 	content varchar(500),
 	date Date,
 	primary key(id),
-	foreign key user_id references TB_USER(user_id)
+	foreign key user_id references USER(user_id)
 );
 ```
