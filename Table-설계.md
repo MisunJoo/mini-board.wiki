@@ -1,5 +1,5 @@
 ```
-CREATE TB_USER (
+CREATE USER (
 	id not null, auto_increment,
 	user_id varchar(20),
 	password varchar(20),
@@ -8,7 +8,7 @@ CREATE TB_USER (
 ```
 
 ```
-CREATE TB_ARTICLE (
+CREATE ARTICLE (
 	id not null, auto_increment,
 	user_id varchar(20),
 	country varchar(10),
