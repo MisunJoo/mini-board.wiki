@@ -10,14 +10,14 @@ CREATE TABLE user (
 ```
 CREATE TABLE article (
 	id bigint not null auto_increment,
-	user_id varchar(20),
+	user_name varchar(20),
 	country varchar(10),
 	category varchar(10),
 	title varchar(50),
 	content varchar(500),
 	reg_date Date,
 	primary key(id),
-	foreign key(user_id) references user(user_id)
+	foreign key(user_name) references user(user_name)
 );
 ```
 
