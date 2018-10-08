@@ -20,3 +20,7 @@ CREATE ARTICLE (
 	foreign key user_id references USER(user_id)
 );
 ```
+
+```
+CREATE REPLY()
+```
