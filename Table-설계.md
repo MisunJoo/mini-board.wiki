@@ -13,9 +13,9 @@ id bigint not null auto_increment,
 user_id bigint,
 country varchar(10),
 category varchar(10),
-title varchar(50),
-content varchar(500),
-reg_date Date,
+title varchar(10),
+content text,
+reg_date date,
 primary key(id),
 foreign key(user_id) references user(id)
 );
